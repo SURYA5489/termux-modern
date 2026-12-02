@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern build design tokens (day) -->
+    <color name="termux_drawer_bg">#F6F8FB</color>
+    <color name="termux_on_drawer">#0F172A</color>
+    <color name="termux_on_drawer_muted">#5B6B7F</color>
+    <color name="termux_drawer_button_bg">#E6EDF4</color>
+    <color name="termux_accent">#16A34A</color>
+    <color name="termux_accent_container">#DCFCE7</color>
+    <color name="termux_ripple">#3316A34A</color>
+    <color name="termux_session_error">#DC2626</color>
+
+    <!-- Terminal toolbar / extra keys -->
+    <color name="termux_toolbar_bg">#121A22</color>
+    <color name="termux_toolbar_text">#E6EDF3</color>
+    <color name="termux_toolbar_active_bg">#22C55E</color>
+    <color name="termux_toolbar_active_text">#04140A</color>
+    <color name="termux_toolbar_divider">#1E2A36</color>
+</resources>
